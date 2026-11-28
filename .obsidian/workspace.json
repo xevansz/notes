@@ -22,17 +22,17 @@
             }
           },
           {
-            "id": "55b95db6d3237799",
+            "id": "c88e1403f8305bc7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30 Reading & Culture/Books to Read.md",
+                "file": "50 Reference & Tech/Home server.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Books to Read"
+              "title": "Home server"
             }
           }
         ],
@@ -186,9 +186,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "55b95db6d3237799",
+  "active": "c88e1403f8305bc7",
   "lastOpenFiles": [
+    "Attachments/Screenshot_20261128_101853.png",
     "towatch.md",
+    "50 Reference & Tech/Home server.md",
+    "README.md",
     "30 Reading & Culture/Books to Read.md",
     "todo.md",
     "00 Meta/Dashboard.md",
@@ -215,10 +218,7 @@
     "learning/Tips.md",
     "learning/Cybersecurity.md",
     "Books.md",
-    "Bible notes/Bibleieeileielei.md",
-    "README.md",
     "cpumemory.pdf",
-    "Bible notes/Index.md",
     "Bible notes",
     "learn/images/sq_loss.png",
     "csIv6ewi.bck",

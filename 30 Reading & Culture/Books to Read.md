@@ -51,12 +51,19 @@ tags:
 - [ ] *East of Eden*
 - [ ] *Of Mice and Men*
 
+### Marcus Arelius
+- [ ] I don't know, Should start some? 
+
 ### Other 20th Century Fiction & Drama
 - [ ] *Flowers for Algernon* — Daniel Keyes
 - [ ] *Lord of the Flies* — William Golding
 - [ ] *One Flew Over the Cuckoo's Nest* — Ken Kesey
 - [ ] *I, Claudius* — Robert Graves
 - [ ] *Fear and Loathing in Las Vegas* — Hunter S. Thompson
+
+---
+## Self Help
+- [ ] The naked mind - Annie Grace About alcoholism 
 
 ---
 
@@ -92,6 +99,13 @@ tags:
 - [ ] *Bhagavad Gita*
 - [ ] *The Apocrypha*
 - [ ] *Book of Mormon* — [Study Online](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=eng)
+
+### Religious
+- [ ] Applause of heaven - Max lucado
+
+---
+### Read
+[Good Reads](https://www.goodreads.com/user/show/118481312-spricy-acadia)
 
 ---
 *Related: [[Web & Articles]] | [[Spiritual Gifts - Tongues]]*

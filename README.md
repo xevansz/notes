@@ -11,3 +11,6 @@
 - **`30 Reading & Culture/`**: Reading lists, literature, philosophy, high-signal essays, and webmaster tools.
 - **`40 Faith/`**: Biblical studies, scripture analyses, and theological notes.
 - **`50 Reference & Tech/`**: Hardware & device reference guides (e.g. OnePlus ADB debloat list).
+
+#### Tools
+- Finalmouse

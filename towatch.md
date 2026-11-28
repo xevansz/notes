@@ -150,7 +150,6 @@
 - Enldess Summer
 - By your side
 - If You Love
-- My Royal Nemesis (2026)
 - Extreme Job (2019)
 - Lunar Secret
 - Where the Mask Ends (2026)
@@ -169,7 +168,6 @@
 - Made in Korea 
 - Teh Last House 
 - Revelatiosn
-- Oxytocin
 - love on Hire
 - My Boss I Love You (2026)
 - Under Her Rules
@@ -178,6 +176,8 @@
 - A Splendid Match (2026)
 - The Double (2024)
 - sins of kujo - netflix
+- Key to the Phoenix Heart (2026)
+- veil of shadows
 ### Currently watching
 - love story in the 70's ep 2
 - Moonlit reunion ep24
