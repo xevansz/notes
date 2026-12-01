@@ -17,7 +17,7 @@ tags:
 ## 📄 Key Papers & Essential Reading
 
 - **Memory Architecture**:
-  - [[Attachments/cpumemory.pdf|What Every Programmer Should Know About Memory (Ulrich Drepper)]] — The definitive Red Hat guide on CPU caches, memory controllers, DMA, and cache lines.
+  - [[cpumemory.pdf|What Every Programmer Should Know About Memory (Ulrich Drepper)]] — The definitive Red Hat guide on CPU caches, memory controllers, DMA, and cache lines.
 - **Latency Numbers Every Programmer Should Know**:
   Run in terminal:
   ```bash

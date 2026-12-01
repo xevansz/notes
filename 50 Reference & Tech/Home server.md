@@ -8,4 +8,4 @@
 
 
 ### Setup Commands
-![[Screenshot_20261128_101853.png|433]]
+![[commands.png|433]]

@@ -11,6 +11,14 @@
 - **`30 Reading & Culture/`**: Reading lists, literature, philosophy, high-signal essays, and webmaster tools.
 - **`40 Faith/`**: Biblical studies, scripture analyses, and theological notes.
 - **`50 Reference & Tech/`**: Hardware & device reference guides (e.g. OnePlus ADB debloat list).
+- **`60 Attachments`**: Useful docs & attachments of files
 
 #### Tools
-- Finalmouse
+- [Finalmouse](https://finalmouse.com/) - `Mouse`
+- [MechKeys](https://meckeys.com/) - `Keyboard`
+
+### Projects to do: 
+- **GlyphMatch**: Broadly transferable computer vision and retrieval skills
+- **Foley & Sample Atlas**: Cross-modal audio and text retrieval 
+- **Tiny Worlds**: Our next exploratory project 
+- **Memoria**: Check Github

@@ -17,25 +17,13 @@ Become dependable.
 Become a man whose word means something.
 
 **TO-DO**:
-* ML - study and apply - Memoria project after app is done.
+* ML - study and apply 
 * Naukri Linkedin Indeed and Instahyre - Apply in these sites Indeed, Glassdoor
 * motor full alert
 * Mahi pop corn research
-* Newroop website
-* torah - church things
-* Memoria - Gladys
-
-## Workout
-* Push
-* Pull
-* Squats
-1.Deadhang : 3 x 60s
-3. Wall sit : 2 x 60s
-2. Plank : 3 x 30s - Hollow body
-* crucifix crunch
-* core hold series
-* side plank rises
-
+* torah pdf 
+* Gladys Books
+* Fingerprint
 ## finance:
 * Zerodha Varsity
 * let's talk Money - Monika Halan

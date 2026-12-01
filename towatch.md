@@ -178,6 +178,11 @@
 - sins of kujo - netflix
 - Key to the Phoenix Heart (2026)
 - veil of shadows
+- killer paradox
+- The Roundup
+- Nine puzzles
+- Beyond evil
+- 
 ### Currently watching
 - love story in the 70's ep 2
 - Moonlit reunion ep24
@@ -222,6 +227,7 @@
 - Beast - idris ilba
 - Old School
 - In time
+- 
 ## TV show
 - leonardo
 - Dexter  - s8 netflix and  new ones. 

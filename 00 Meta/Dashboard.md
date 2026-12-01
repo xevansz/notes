@@ -36,10 +36,6 @@ Welcome to your central knowledge hub. Use this dashboard to navigate across top
 
 ### ⚙️ [[50 Reference & Tech]]
 - [[OnePlus Android Debloat List]] — Grouped ADB debloat packages for OnePlus/ColorOS devices.
-- Attachments & PDFs: [[Attachments/cpumemory.pdf|Drepper — What Every Programmer Should Know About Memory]]
+- Attachments & PDFs: [[cpumemory.pdf|Drepper — What Every Programmer Should Know About Memory]]
 
 ---
-
-## 📌 Daily & Quick Access
-- [[todo|Tasks (Todo)]]
-- [[towatch|Watchlist]]
