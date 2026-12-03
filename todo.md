@@ -24,6 +24,7 @@ Become a man whose word means something.
 * torah pdf 
 * Gladys Books
 * Fingerprint
+
 ## finance:
 * Zerodha Varsity
 * let's talk Money - Monika Halan

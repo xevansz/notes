@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "9411db663116b7dc",
+        "id": "457cd371f08e440c",
         "type": "tabs",
         "children": [
           {
-            "id": "8491b479c30b7775",
+            "id": "4cb2bc2895b4bd31",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "00 Meta/Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Dashboard"
+            }
+          },
+          {
+            "id": "ca8d596a607db4f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "towatch.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "towatch"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -168,15 +183,23 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "8491b479c30b7775",
+  "active": "ca8d596a607db4f1",
   "lastOpenFiles": [
     "todo.md",
-    "towatch.md",
     "README.md",
+    "00 Meta/Templates/Templates.md",
     "00 Meta/Dashboard.md",
+    "00 Meta/Templates",
+    "30 Reading & Culture/Web & Articles.md",
+    "30 Reading & Culture/games.md",
+    "10 Computer Science/Machine Learning.md",
+    "10 Computer Science/Programming Fundamentals.md",
+    "10 Computer Science/System Design.md",
+    "towatch.md",
     "50 Reference & Tech/OnePlus Android Debloat List.md",
     "50 Reference & Tech/Home server.md",
     "60 Attachments/commands.png",
@@ -185,12 +208,8 @@
     "40 Faith/Spiritual Gifts - Tongues.md",
     "30 Reading & Culture/Books to Read.md",
     "20 Career & Mindset/Computational Thinking.md",
-    "30 Reading & Culture/Web & Articles.md",
-    "10 Computer Science/Machine Learning.md",
-    "10 Computer Science/System Design.md",
     "20 Career & Mindset/Interview & Communication Tips.md",
     "10 Computer Science/Geohot - What is Programming.md",
-    "10 Computer Science/Programming Fundamentals.md",
     "todo.mdb0kKYo.bck",
     "todo.mdujmsoT.bck",
     "10 Computer Science/Cybersecurity.md",
@@ -202,14 +221,11 @@
     "learning/Resources for Learning.md",
     "learning/Programming.md",
     "learning/Miscellaneous.md",
-    "learning/Tips.md",
-    "learning/Cybersecurity.md",
     "cpumemory.pdf",
     "Bible notes",
     "learn/images/sq_loss.png",
     "csIv6ewi.bck",
     "csN5XVUx.bck",
-    "csyrtqEy.bck",
-    "csrVLJJw.bck"
+    "csyrtqEy.bck"
   ]
 }

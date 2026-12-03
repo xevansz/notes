@@ -1,3 +1,12 @@
+---
+title: Home Server Setup & Self-Hosting
+tags:
+  - self-hosting
+  - homelab
+  - linux
+  - reference
+---
+
 - [Finance Managar - Actual Budget](https://actualbudget.org/docs/install/)
 - [Immich - Images](https://immich.app/)
 - NextCloud. Do we need it? let's keep [it](https://nextcloud.com/)

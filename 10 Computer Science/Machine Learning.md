@@ -10,6 +10,8 @@ tags:
 
 > *"Machine learning is basically us telling a machine to be a scientist. Acquire data, find patterns, classify/analyze, and interpret. We teach the machine to perform well as a scientist, tell them to use a specific algorithm and mathematical equation, and when they perform well, we deploy them."*
 
+- [course by geohot](https://10-411.com/)
+
 ---
 
 ## 🔬 Core Learning Paradigms
@@ -54,6 +56,9 @@ $$\text{Inputs / Features } (X) \longrightarrow \left[ \text{Model Parameters } 
 - [Nous-Hermes-2-Yi-34B (HuggingFace)](https://huggingface.co/NousResearch/Nous-Hermes-2-Yi-34B)
 - [Sue Ellen Haupt — AI/ML Applied Paper](https://www.cisl.ucar.edu/sites/default/files/2021-10/0900%20June%2024%20Haupt_0.pdf)
 - [O'Reilly: Programming Collective Intelligence (PDF)](https://theswissbay.ch/pdf/Gentoomen%20Library/Programming/O%27Reilly%20Programming%20Series/O%27Reilly%20Programming%20Collective%20Intelligence.pdf)
+- https://www.cs.cmu.edu/afs/cs.cmu.edu/user/mitchell/ftp/mlbook.html
+- https://probml.github.io/pml-book/
+- https://web.archive.org/web/20250106231406/http://ciml.info/
 
 ---
 *Related: [[Geohot - What is Programming]] | [[Programming Fundamentals]]*

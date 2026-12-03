@@ -8,6 +8,7 @@
 - Link Clink
 - To be heroic
 - Monster and griffith anime breserk
+
 ## Drama
 - Word of Honor
 - Twelve Letters (2025)
@@ -76,6 +77,7 @@
 - Vagabond
 - Life on Mars
 - Bring It On, Ghost (2016)
+- Chicago Typewriter (2017)
 - Dear M
 - The witch 
 - Our blues
@@ -138,9 +140,7 @@
 - Girl from Nowhere
 - Ashes to Crown (2026)
 - Beyond Evil
-- My Marvellous Dream Is You
 - Affair (2024),
--  Hometown Romance
 - Shades
 - Affinity
 - The legend of shen Li
@@ -152,7 +152,6 @@
 - If You Love
 - Extreme Job (2019)
 - Lunar Secret
-- Where the Mask Ends (2026)
 - Genius Girlfriend (2026)
 - Pls Love (2026)
 - hot stove league - netflix 
@@ -182,7 +181,11 @@
 - The Roundup
 - Nine puzzles
 - Beyond evil
-- 
+- My Beautiful Bride (2015)
+- Don't Dare to Dream (2016)
+- Fake It Till You Make It (2023)
+- Shining for One Thing (2022)
+
 ### Currently watching
 - love story in the 70's ep 2
 - Moonlit reunion ep24
@@ -191,6 +194,7 @@
 - glory cdrama
 - chasing love ep3
 - fulfill ep2 
+
 ## Movie
 - Dacoit
 - Toxic: A faity tale for adults
@@ -208,9 +212,6 @@
 - LifeHack
 - The Secret: Dare to Dream
 - Wedding Daze
-- The Early Spring (2026)
-- Fake It Till You Make It (2023)
-- Shining for One Thing (2022)
 - Erin Brockovich
 - Birth 2004
 - The Pirates (2014)
@@ -227,7 +228,8 @@
 - Beast - idris ilba
 - Old School
 - In time
-- 
+- Love in the Big City (2024)
+
 ## TV show
 - leonardo
 - Dexter  - s8 netflix and  new ones. 
@@ -237,5 +239,6 @@
 - Adolescence
 - war machine
 - Spartacus: House of Ashur
+
 ## Novel
 Invincible Mumu, Absolute Sword Sense, Myst Might and Mayhem, Nano Machine 150? I think and another one with a spoilery name

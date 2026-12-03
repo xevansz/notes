@@ -1,3 +1,11 @@
+---
+title: Games
+tags:
+  - gaming
+  - wishlist
+  - culture
+---
+
 ## Games I would to play or replay
 
 - God of war

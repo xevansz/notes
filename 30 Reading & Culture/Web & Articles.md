@@ -35,6 +35,9 @@ tags:
   - [The Power of Intelligence (The Squishy Things)](https://www.lesswrong.com/posts/aiQabnugDhcrFtr9n/the-power-of-intelligence)
 - [Pascal's Mugging (Nick Bostrom)](https://nickbostrom.com/papers/pascal.pdf)
 - [Schema for Centralized Exchange](https://www.youtube.com/watch?v=8nev8kVUegk)
+- [A good guy with an LLM](https://huggingface.co/blog/jeffboudier/open-model-cyber-defense)
+- [SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html)
+- [How Machines Think](https://thinkingmachines.ai/)
 
 ---
 
