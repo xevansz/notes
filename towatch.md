@@ -159,7 +159,7 @@
 - fragrance of the first flower - netwlifx
 - ccashero - netflix 
 - take charge of my heart - netflix 
-- Teh price of coonfession - netflix 
+- The price of confession - netflix 
 - 100 days of decception 
 - oh my ghost cccllients 
 - juvenile justice 
@@ -185,19 +185,39 @@
 - Don't Dare to Dream (2016)
 - Fake It Till You Make It (2023)
 - Shining for One Thing (2022)
+- Kill Me, Heal Me (2015)
+- Mystic Pop-Up Bar (2020)
+- The Tale of Lady Ok (2024)
+- A Love Other than Yours (2026)
+- Lost You Forever (2023)
+- Under the Skin (2022)
+- The Wanted Detective (2025)
+- Duel (2017)
+- The Fiery Priest Season
+- Song of the Bandits (2023)
+- Island (2022)
+- Live Up to Your Name (2017)
+- Behind Every Star (2022)
+- Kidnappers game
+- Love between Fairy and Devil (2022)
+- The Blue Whisper: Part 1 (2022)
+- The Shadow Sovereign (2026)
+- Lost You Forever (2023)
+- Wonderland of Love (2023)
+- Wonderful World (2024)
+- Story of Yanxi Palace (2018)
 
 ### Currently watching
 - love story in the 70's ep 2
 - Moonlit reunion ep24
 - Fox Spirit Matchmaker 2: Love in Pavilion
-- Pluto (2024)
 - glory cdrama
-- chasing love ep3
-- fulfill ep2 
+- wonderfools
 
 ## Movie
 - Dacoit
 - Toxic: A faity tale for adults
+- The Old Woman with the Knife (2025)
 - The Odyssey
 - Along with the Gods: The Two Worlds
 - The First Ride
@@ -229,6 +249,9 @@
 - Old School
 - In time
 - Love in the Big City (2024)
+- V (2026)
+- This Is Not What I Expected (2017)
+- The Villainess (2017)
 
 ## TV show
 - leonardo

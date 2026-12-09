@@ -38,6 +38,7 @@ tags:
 - [A good guy with an LLM](https://huggingface.co/blog/jeffboudier/open-model-cyber-defense)
 - [SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html)
 - [How Machines Think](https://thinkingmachines.ai/)
+- [Super Intelligence](https://idlewords.com/talks/superintelligence.htm)
 
 ---
 

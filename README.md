@@ -1,5 +1,5 @@
 <div align="center">
-    <h1>【 Personal Notes & Second Brain 】</h1>
+    <h1>【 Scribbles of the Tax Collector 】</h1>
     <h3>Welcome!</h3>
 </div>
 
@@ -14,8 +14,8 @@
 - **`60 Attachments`**: Useful docs & attachments of files
 
 #### Tools
-- [Finalmouse](https://finalmouse.com/) - `Mouse`
-- [MechKeys](https://meckeys.com/) - `Keyboard`
+- [Finalmouse](https://finalmouse.com/), [zowiee](https://zowie.benq.com/en-in/index.html)  - `Mouse`
+- [MechKeys](https://meckeys.com/) , [rexus](https://rexus.id/collections/keyboard) - `Keyboard`, 
 
 ### Projects to do: 
 - **GlyphMatch**: Broadly transferable computer vision and retrieval skills
